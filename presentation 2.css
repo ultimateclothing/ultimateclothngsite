@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: black;
+}
+
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid whitesmoke;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span,
+.footer-logo span {
+    color: grey;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: gray;
+}
+
+.login-btn {
+    border: 1px solid black;
+    padding: 12px 22px;
+}
+
+.login-btn:hover {
+    background: b;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.9),
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.15)
+        ),
+        url("images/shirt1.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.label {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(50px, 8vw, 100px);
+    line-height: .9;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    color: ghostwhite;
+}
+
+.description {
+    max-width: 500px;
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.main-btn:hover {
+    background: #111;
+    color: white;
+    outline: 1px solid white;
+}
+
+
+/* COLLECTION */
+
+.collection {
+    max-width: 1200px;
+    margin: auto;
+    padding: 110px 30px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: gray;
+}
+
+.section-heading h2 {
+    font-size: 45px;
+    margin-top: 12px;
+}
+
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product {
+    background:wheat;
+    overflow: hidden;
+    transition: .4s;
+    /* height: 300px;
+    width: 200px; */
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.12);
+}
+
+.product-image {
+    height: 790px;
+    /* width: 200px; */
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product:hover img {
+    transform: scale(1.06);
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-info span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: grey;
+}
+
+.product-info h3 {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.price {
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.product button {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid black;
+    background: black;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.product button:hover {
+    background: white;
+    color: black;
+}
+
+
+/* BRAND SECTION */
+
+.brand-section {
+    background: black;
+    color: white;
+    padding: 120px 10%;
+}
+
+.brand-section div {
+    max-width: 700px;
+}
+
+.brand-section p:first-child {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #aaa;
+}
+
+.brand-section h2 {
+    font-size: clamp(40px, 7vw, 80px);
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.brand-section h2 span {
+    color: gray;
+}
+
+.brand-section p:last-child {
+    color: gainsboro;
+    line-height: 1.8;
+}
+
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.contact p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgba(128, 128, 128, 0.678);
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin: 15px 0 30px;
+}
+
+.contact a {
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    margin: 8px 15px;
+    font-weight: 700;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+footer p {
+    margin-top: 15px;
+    color: grey;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 50px 25px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 430px;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .brand-section {
+        padding: 80px 25px;
+    }
+}
+.products{
+    width: 2900px;
+}
+.hero-content{
+    animation-name: ten;
+    animation-duration: 14s;
+    animation-iteration-count: infinite;
+    color: white;
+    
+}
+@keyframes ten{
+    from{
+        color: white;
+    }
+    to{
+        color: black;
+    }
+}
+.dd{
+    animation-name: top;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    background-color: black;
+}
+
+
+
+
+
